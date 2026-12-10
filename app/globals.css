@@ -3,6 +3,10 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --font-heading: "Newsreader Variable";
+    --font-body: "Public Sans Variable";
+  }
   html { scroll-behavior: smooth; }
   body {
     @apply bg-paper font-body text-ink antialiased;
