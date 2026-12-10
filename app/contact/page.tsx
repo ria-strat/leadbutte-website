@@ -11,7 +11,7 @@ export default function ContactPage() {
       <PageHeader label="Contact" title="Let's talk." subhead="Whether you want to apply, sponsor a seat, partner or just learn more, email us and a member of the team will get back to you." />
       <section className="py-20">
         <Container>
-          <a href={`mailto:${site.email}`} className="link-underline font-heading text-4xl text-oak sm:text-6xl">{site.email}</a>
+          <a href={`mailto:${site.email}`} className="link-underline font-heading text-4xl text-navy sm:text-6xl">{site.email}</a>
         </Container>
       </section>
     </>

@@ -4,7 +4,7 @@ export function SectionHead({ index, label, title, intro, light = false }: { ind
   return (
     <div className="max-w-3xl">
       <p className={`label mb-5 flex items-center gap-3 ${light ? "text-paper/70" : ""}`}>
-        {index && <span className={`font-heading text-sm normal-case tracking-normal ${light ? "text-straw" : "text-clay"}`}>{index}</span>}
+        {index && <span className={`font-heading text-sm normal-case tracking-normal ${light ? "text-gold" : "text-gold-deep"}`}>{index}</span>}
         <span className={`h-px w-8 ${light ? "bg-paper/40" : "bg-ink/30"}`} />
         {label}
       </p>

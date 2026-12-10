@@ -8,8 +8,7 @@ export const home = {
     primary: { label: "Join the 2027–28 interest list", href: "/apply" },
     secondary: { label: "Partner with us", href: "/partner" },
     places: ["Chico", "Oroville", "Paradise", "Gridley", "Biggs", "Magalia", "Durham", "Palermo", "Concow", "Berry Creek"],
-    placesCaption: "One cohort. Every corner of the county.",
-    photo: "[[PHOTO: a cohort session on location outside Chico, people mid-conversation. No fire or burn-scar imagery.]]"
+    placesCaption: "One cohort. Every corner of the county."
   },
   why: {
     label: "Why it matters",

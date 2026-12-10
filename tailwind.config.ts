@@ -1,23 +1,21 @@
 import type { Config } from "tailwindcss";
 
 /*
- * Palette drawn from Butte County itself, not a template:
- * oak (valley oak), straw (rice stubble and foothill grass in summer),
- * river (Feather River slate), clay (Table Mountain red soil), paper and ink.
+ * Palette taken from the LEADButte logo: navy, sky and gold,
+ * set on warm paper with a navy-black ink.
  */
 const config: Config = {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}", "./lib/**/*.{ts,tsx}", "./content/**/*.ts"],
   theme: {
     extend: {
       colors: {
-        ink: "#18211C",
-        paper: "#F5F0E6",
-        bone: "#EBE3D3",
-        oak: { DEFAULT: "#2C4636", deep: "#1E3127", light: "#4E6B57" },
-        straw: { DEFAULT: "#D9A441", deep: "#8C6212", pale: "#F2DFB4" },
-        river: { DEFAULT: "#35606E", pale: "#D5E2E4" },
-        clay: { DEFAULT: "#A94F34", pale: "#F0D5C9" },
-        stone: "#5B625C"
+        ink: "#121A2E",
+        paper: "#F6F2EA",
+        bone: "#ECE5D8",
+        navy: { DEFAULT: "#223F8A", deep: "#15275A", light: "#3F5FA8" },
+        sky: { DEFAULT: "#5993D4", pale: "#DCE8F6" },
+        gold: { DEFAULT: "#F7B634", deep: "#8A5A00", pale: "#FCEBC4" },
+        stone: "#5A6170"
       },
       fontFamily: {
         heading: ["var(--font-heading)", "Georgia", "serif"],

@@ -18,14 +18,14 @@ export function ProgramTimeline({ stages }: { stages: Stage[] }) {
           if (e.key === "ArrowLeft") setActive((a) => Math.max(a - 1, 0));
         }}>
         <div aria-hidden className="absolute left-0 right-0 top-[11px] h-px bg-ink/20" />
-        <div aria-hidden className="absolute left-0 top-[11px] h-[2px] bg-oak transition-all duration-500 ease-out"
+        <div aria-hidden className="absolute left-0 top-[11px] h-[2px] bg-navy transition-all duration-500 ease-out"
           style={{ width: `${(active / (stages.length - 1)) * 100}%` }} />
         {stages.map((s, i) => (
           <button key={s.key} role="tab" aria-selected={i === active} aria-controls="stage-panel" tabIndex={i === active ? 0 : -1}
             onClick={() => setActive(i)}
             className={`group relative flex flex-col items-start gap-4 pr-2 text-left ${i === stages.length - 1 ? "items-end text-right" : ""}`}>
-            <span className={`relative z-10 h-[23px] w-[23px] rounded-full border-2 transition-colors duration-300 ${i <= active ? "border-oak bg-oak" : "border-ink/30 bg-paper group-hover:border-oak"}`}>
-              {i === active && <span className="absolute inset-[5px] rounded-full bg-straw" />}
+            <span className={`relative z-10 h-[23px] w-[23px] rounded-full border-2 transition-colors duration-300 ${i <= active ? "border-navy bg-navy" : "border-ink/30 bg-paper group-hover:border-navy"}`}>
+              {i === active && <span className="absolute inset-[5px] rounded-full bg-gold" />}
             </span>
             <span className={`font-heading text-base leading-tight sm:text-2xl ${i === active ? "text-ink" : "text-ink/50 group-hover:text-ink"}`}>{s.title}</span>
           </button>

@@ -5,7 +5,7 @@ import { Rich } from "@/lib/rich";
 
 export function CtaBand({ title, body, actions }: { title: string; body?: string; actions: { label: string; href: string }[] }) {
   return (
-    <section className="relative overflow-hidden bg-oak-deep text-paper">
+    <section className="relative overflow-hidden bg-navy-deep text-paper">
       <Contours className="text-paper/[0.06]" />
       <Container className="relative grid gap-10 py-20 sm:py-24 lg:grid-cols-12 lg:items-end">
         <div className="lg:col-span-7">

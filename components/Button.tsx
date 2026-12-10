@@ -4,9 +4,9 @@ import type { ReactNode } from "react";
 type Variant = "primary" | "secondary" | "light";
 
 const styles: Record<Variant, string> = {
-  primary: "bg-ink text-paper hover:bg-oak",
+  primary: "bg-ink text-paper hover:bg-navy",
   secondary: "border border-ink/30 text-ink hover:border-ink hover:bg-ink hover:text-paper",
-  light: "bg-paper text-ink hover:bg-straw"
+  light: "bg-paper text-ink hover:bg-gold"
 };
 
 export function Button({

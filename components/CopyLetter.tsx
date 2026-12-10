@@ -16,7 +16,7 @@ export function CopyLetter({ text }: { text: string }) {
             setCopied(true);
             setTimeout(() => setCopied(false), 2000);
           }}
-          className="min-h-[44px] text-sm font-semibold text-oak hover:text-ink"
+          className="min-h-[44px] text-sm font-semibold text-navy hover:text-ink"
         >
           <span aria-live="polite">{copied ? "Copied" : "Copy note"}</span>
         </button>

@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { PageHeader } from "@/components/PageHeader";
+import { Photo } from "@/components/Photo";
+import { photos } from "@/content/photos";
 import { ProgramTimeline } from "@/components/ProgramTimeline";
 import { Reveal } from "@/components/Reveal";
 import { SectionHead } from "@/components/SectionHead";
@@ -19,6 +21,12 @@ export default function ProgramPage() {
     <>
       <PageHeader label={header.label} title={header.title} subhead={header.subhead} />
 
+      <section className="pt-16">
+        <Container>
+          <Photo photo={photos.retreat} ratio="aspect-[16/9] sm:aspect-[21/9]" sizes="100vw" priority caption="The opening retreat. Trust gets built here, before the monthly sessions begin." />
+        </Container>
+      </section>
+
       <section className="py-20 sm:py-24">
         <Container>
           <SectionHead index="01" label="How the year works" title="From retreat to graduation." />
@@ -35,12 +43,17 @@ export default function ProgramPage() {
             <ol className="columns-1 gap-10 sm:columns-2">
               {explore.topics.map((t, i) => (
                 <li key={t} className="mb-1 flex break-inside-avoid items-baseline gap-4 border-b border-ink/15 py-4">
-                  <span className="w-6 font-heading text-sm italic text-clay">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="w-6 font-heading text-sm italic text-gold-deep">{String(i + 1).padStart(2, "0")}</span>
                   <span className="font-heading text-xl">{t}</span>
                 </li>
               ))}
             </ol>
           </Reveal>
+          <div className="grid grid-cols-3 gap-3 sm:gap-5 lg:col-span-12">
+            <Photo photo={photos.dayHealth} ratio="aspect-[4/5]" sizes="33vw" />
+            <Photo photo={photos.dayEducation} ratio="aspect-[4/5]" sizes="33vw" />
+            <Photo photo={photos.lounge} ratio="aspect-[4/5]" sizes="33vw" />
+          </div>
         </Container>
       </section>
 

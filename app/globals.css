@@ -14,8 +14,8 @@
   }
   h1, h2, h3 { @apply font-heading text-ink; text-wrap: balance; }
   p { text-wrap: pretty; }
-  ::selection { @apply bg-straw-pale text-ink; }
-  :focus-visible { @apply outline outline-2 outline-offset-4 outline-river; }
+  ::selection { @apply bg-gold-pale text-ink; }
+  :focus-visible { @apply outline outline-2 outline-offset-4 outline-sky; }
 }
 
 @layer components {
@@ -34,7 +34,7 @@
 
   /* Placeholders stay visible on previews so reviewers can find them. */
   .ph {
-    @apply rounded-sm bg-straw-pale px-1 font-body text-[0.85em] font-medium text-straw-deep;
+    @apply rounded-sm bg-gold-pale px-1 font-body text-[0.85em] font-medium text-gold-deep;
     box-decoration-break: clone;
     -webkit-box-decoration-break: clone;
     outline: 1px dashed rgba(140, 98, 18, 0.45);

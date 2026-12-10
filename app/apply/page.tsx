@@ -34,7 +34,7 @@ export default function ApplyPage() {
             <ol className="mt-5 border-l border-ink/20">
               {apply.timeline.map((t) => (
                 <li key={t.what} className="relative pb-7 pl-7 last:pb-0">
-                  <span aria-hidden className="absolute -left-[5px] top-1.5 h-[9px] w-[9px] rounded-full bg-oak" />
+                  <span aria-hidden className="absolute -left-[5px] top-1.5 h-[9px] w-[9px] rounded-full bg-navy" />
                   <p className="text-sm text-stone"><Rich text={t.when} /></p>
                   <p className="font-heading text-xl">{t.what}</p>
                 </li>

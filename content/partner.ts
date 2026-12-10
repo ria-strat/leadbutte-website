@@ -58,6 +58,11 @@ export const partner = {
   },
   sponsors: {
     label: "Current and past sponsors",
-    note: "[[FACT: confirm sponsor logos and permission to display them]]"
+    note: "[[FACT: confirm these are current and OK to display]]",
+    logos: [
+      { name: "American Red Cross", src: "/images/sponsors/american-red-cross.png", width: 1187, height: 361 },
+      { name: "Golden Valley Bank Community Foundation", src: "/images/sponsors/golden-valley-bank-foundation.png", width: 320, height: 113 },
+      { name: "Camp Fire Collaborative", src: "/images/sponsors/camp-fire-collaborative.png", width: 600, height: 600 }
+    ]
   }
 };

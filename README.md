@@ -23,7 +23,7 @@ the forms tell visitors to email info@leadbutte.org directly.
 
 ## Design
 
-Palette from Butte County: oak, straw, river, clay, on paper and ink (`tailwind.config.ts`).
+Palette from the LEADButte logo: navy, sky and gold, on paper and ink (`tailwind.config.ts`). Logos live in `public/brand`, photos in `public/images` (list in `content/photos.ts`).
 Type: Newsreader (headings) and Public Sans (body). No fire or burn-scar imagery in heroes.
 
 ## Develop

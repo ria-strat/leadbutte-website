@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -22,10 +23,8 @@ export function Nav({ ctaLabel }: { ctaLabel: string }) {
   return (
     <header className={`sticky top-0 z-40 transition-colors duration-300 ${scrolled || open ? "border-b border-ink/10 bg-paper/95 backdrop-blur" : "border-b border-transparent bg-paper"}`}>
       <Container className="flex h-[72px] items-center justify-between gap-6">
-        <Link href="/" className="flex items-baseline gap-2" aria-label="LEADButte home">
-          <span className="font-heading text-[1.6rem] font-semibold leading-none tracking-tight">
-            LEAD<span className="italic font-normal text-oak">Butte</span>
-          </span>
+        <Link href="/" className="flex items-center" aria-label="LEADButte home">
+          <Image src="/brand/logo-wordmark.png" alt="LEADButte" width={1456} height={300} priority className="h-8 w-auto sm:h-9" />
         </Link>
 
         <nav aria-label="Main" className="hidden items-center gap-7 lg:flex">
@@ -36,17 +35,17 @@ export function Nav({ ctaLabel }: { ctaLabel: string }) {
                 key={item.href}
                 href={item.href}
                 aria-current={active ? "page" : undefined}
-                className={`relative py-2 text-[0.95rem] font-medium transition-colors hover:text-oak ${active ? "text-oak" : "text-ink/80"}`}
+                className={`relative py-2 text-[0.95rem] font-medium transition-colors hover:text-navy ${active ? "text-navy" : "text-ink/80"}`}
               >
                 {item.label}
-                <span className={`absolute -bottom-0.5 left-0 h-[2px] bg-straw transition-all duration-300 ease-out ${active ? "w-full" : "w-0"}`} />
+                <span className={`absolute -bottom-0.5 left-0 h-[2px] bg-gold transition-all duration-300 ease-out ${active ? "w-full" : "w-0"}`} />
               </Link>
             );
           })}
         </nav>
 
         <div className="hidden lg:block">
-          <Link href="/apply" className="inline-flex min-h-[44px] items-center rounded-[3px] bg-ink px-5 text-sm font-semibold text-paper transition-colors hover:bg-oak">
+          <Link href="/apply" className="inline-flex min-h-[44px] items-center rounded-[3px] bg-ink px-5 text-sm font-semibold text-paper transition-colors hover:bg-navy">
             {ctaLabel}
           </Link>
         </div>
