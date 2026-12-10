@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-paper font-body text-ink antialiased;
+    font-feature-settings: "ss01", "kern";
+  }
+  h1, h2, h3 { @apply font-heading text-ink; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  ::selection { @apply bg-straw-pale text-ink; }
+  :focus-visible { @apply outline outline-2 outline-offset-4 outline-river; }
+}
+
+@layer components {
+  .label {
+    @apply font-body text-xs font-semibold uppercase tracking-label text-stone;
+  }
+  .rule { @apply h-px w-full bg-ink/15; }
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 100% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 250ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .link-underline:hover { background-size: 0% 1px; background-position: 100% 100%; }
+
+  /* Placeholders stay visible on previews so reviewers can find them. */
+  .ph {
+    @apply rounded-sm bg-straw-pale px-1 font-body text-[0.85em] font-medium text-straw-deep;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    outline: 1px dashed rgba(140, 98, 18, 0.45);
+  }
+  .photo-slot {
+    background-color: theme("colors.bone");
+    background-image: repeating-linear-gradient(135deg, rgba(24, 33, 28, 0.06) 0 1px, transparent 1px 12px);
+  }
+}
+
+/* Scroll reveal. Off when the reader prefers reduced motion. */
+.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 700ms cubic-bezier(0.22, 1, 0.36, 1), transform 700ms cubic-bezier(0.22, 1, 0.36, 1); }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  * { animation: none !important; transition-duration: 0ms !important; }
+}
